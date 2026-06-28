@@ -1,0 +1,43 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+.simulationarea {
+    width: 600px;
+    height: 200px;
+    border: 3px solid #333;
+    position: relative;
+    background-color: #f9f9f9;
+}
+.conveyorbelt{
+    width: 100%;
+    height: 40px;
+    background-color: #555;
+    position: absolute;
+    bottom: 0;
+    /* adding a border to simulate the belt track */
+    border-top: 5px solid #333;
+}
+.box {
+    width: 60px;
+    height: 60px;
+    background-color: #d9534f;
+    /* positioning the box on the belt */
+    position: absolute;
+    bottom: 40px;
+    left: 0;
+    border: 2px solid #b52b27;
+}
+
+#toggleBtn{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 10;
+    cursor: pointer;
+}
